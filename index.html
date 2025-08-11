@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Comercializadora Triviaka</title>
+  <style>
+    body {
+      font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, Arial;
+      margin: 0;
+      background: #ffffff;
+      color: #003479;
+    }
+    h2 {
+      font-size: clamp(22px, 3vw, 28px);
+      font-weight: 800;
+    }
+    strong {
+      color: #05234b;
+    }
+    section {
+      padding: 44px 16px;
+      max-width: 1100px;
+      margin: auto;
+    }
+    /* Tarjetas misión y visión */
+    .card {
+      border: 1px solid #e2e8f0;
+      border-radius: 14px;
+      padding: 18px;
+      box-shadow: 0 1px 2px rgba(2,6,23,.05);
+      background: #00c2cb;
+      color: white;
+    }
+    .card h3 {
+      margin: 0 0 8px;
+      font-size: 18px;
+      font-weight: 700;
+      color: white;
+    }
+    /* Grid responsive */
+    .grid {
+      display: grid;
+      gap: 14px;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    }
+    .service {
+      border: 1px solid #e2e8f0;
+      border-radius: 14px;
+      background: #fff;
+      padding: 16px;
+    }
+    .service h3 {
+      margin: 0;
+      font-size: 16px;
+      font-weight: 700;
+      color: #156669;
+    }
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      border: 1px solid #e2e8f0;
+      border-radius: 999px;
+      padding: 6px 10px;
+      background: #f7fafc;
+      font-size: 13px;
+      margin-right: 8px;
+      margin-bottom: 8px;
+    }
+    .dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: #156669;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Quiénes Somos -->
+  <section id="quienes-somos">
+    <h2>Quiénes Somos</h2>
+    <p>
+      <strong>Triviaka</strong> nace en Monterrey con la misión de simplificar la conexión entre 
+      <strong>marcas reales</strong> y <strong>mercados reales</strong>. Nos especializamos en la distribución de productos para hogar, limpieza y jardín, 
+      <strong>ofreciendo un servicio ágil, confiable y personalizado</strong>.
+    </p>
+    <p>
+      Creemos que una comercializadora no solo debe mover productos, sino generar relaciones de confianza. 
+      Cada entrega y cada contacto con nuestros clientes es una oportunidad para demostrar nuestro compromiso con la 
+      <strong>calidad, puntualidad y precio justo</strong>.
+    </p>
+    <p>
+      Más que un proveedor, somos tu <strong>aliado estratégico</strong> para que los productos lleguen donde deben, cuando deben.  
+      Además de nuestra labor como comercializadora, <strong>Triviaka</strong> también ofrece 
+      <strong>servicios de desarrollo y asesorías para empresas</strong>, ayudando a optimizar procesos, mejorar la cadena de suministro y potenciar el crecimiento.
+    </p>
+
+    <!-- Misión y Visión -->
+    <div style="display: flex; flex-direction: column; gap: 16px; margin-top: 24px;">
+      <div class="card">
+        <h3>Misión</h3>
+        <p>
+          Conectar <strong>marcas reales</strong> con <strong>mercados reales</strong>, ofreciendo soluciones de comercialización, asesoría y acompañamiento adaptadas a cada cliente.  
+          Nuestra meta es generar valor y confianza, impulsando el crecimiento de cada proyecto con <strong>calidad</strong> y <strong>puntualidad</strong>.
+        </p>
+      </div>
+      <div class="card">
+        <h3>Visión</h3>
+        <p>
+          Ser reconocidos como el <strong>aliado estratégico</strong> que impulsa el verdadero potencial de nuestros clientes, fortaleciendo sus operaciones y presencia en el mercado a través de <strong>innovación</strong>, <strong>experiencia</strong> y <strong>mejora continua</strong>.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Servicios -->
+  <section id="servicios">
+    <h2>Nuestros Servicios</h2>
+    <p>Cobertura actual: <strong>Nuevo León</strong> · <strong>Precios personalizados</strong> según alcance y punto de partida.</p>
+    
+    <!-- Badges -->
+    <div>
+      <span class="badge"><span class="dot"></span><strong>Mejorando hoy</strong></span>
+      <span class="badge"><span class="dot"></span><strong>Hecho para crecer</strong></span>
+    </div>
+
+    <!-- Lista de servicios -->
+    <div class="grid" style="margin-top: 20px;">
+      <div class="service">
+        <h3>Comercialización y distribución</h3>
+        <p>Impulsamos tus productos con rutas y gestión de pedidos eficientes para que lleguen a su destino a tiempo.</p>
+      </div>
+      <div class="service">
+        <h3>Asesoría empresarial</h3>
+        <p>Diagnóstico y plan de acción para finanzas, operaciones y crecimiento. Tú eliges el alcance.</p>
+      </div>
+      <div class="service">
+        <h3>Acompañamiento estratégico</h3>
+        <p>Metas, indicadores y seguimiento para asegurar resultados.</p>
+      </div>
+      <div class="service">
+        <h3>Logística y retail</h3>
+        <p>Procesos, layout y abastecimiento coordinados para piso de venta y/o almacén.</p>
+      </div>
+      <div class="service">
+        <h3>Cobranza y administración</h3>
+        <p>Políticas, flujos y control para sanear cartera y ordenar operaciones.</p>
+      </div>
+      <div class="service">
+        <h3>Marketing</h3>
+        <p>Estrategia, campañas y contenido para atraer, convertir y fidelizar.</p>
+      </div>
+      <div class="service">
+        <h3>Diseño</h3>
+        <p>Identidad visual y piezas comerciales coherentes con tu marca.</p>
+      </div>
+      <div class="service">
+        <h3>Fotografía</h3>
+        <p>Producto y marca con luz, estilo y consistencia para e-commerce y redes.</p>
+      </div>
+    </div>
+
+    <!-- Categorías -->
+    <p style="margin-top: 20px;">
+      <strong>Productos:</strong> diversos como <strong>limpieza</strong>, <strong>jardín</strong>, <strong>hogar</strong>, <strong>cerámica</strong> y <strong>vidrio</strong>.
+    </p>
+  </section>
+
+</body>
+</html>
